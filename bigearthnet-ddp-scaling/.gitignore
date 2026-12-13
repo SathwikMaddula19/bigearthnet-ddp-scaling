@@ -1,0 +1,28 @@
+# Data (never commit the dataset)
+*.tar.zst
+*.h5
+*.hdf5
+*.parquet
+*.tif
+data/
+raw/
+
+# Training outputs
+*.pt
+checkpoints/
+logs/
+*.out
+*.err
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

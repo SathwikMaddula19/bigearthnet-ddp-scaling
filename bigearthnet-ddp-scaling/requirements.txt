@@ -1,0 +1,13 @@
+# Install PyTorch first, built for CUDA 12.4 (works with NVIDIA drivers that support CUDA 12.x):
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+torchvision==0.21.0
+h5py
+rasterio
+zstandard
+numpy
+pandas
+pyarrow
+scikit-learn
+matplotlib
+ipykernel

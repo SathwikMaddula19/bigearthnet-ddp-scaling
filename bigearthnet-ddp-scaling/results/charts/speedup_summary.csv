@@ -1,0 +1,7 @@
+configuration,time_1gpu_s,time_2gpu_s,speedup,efficiency_pct
+"FP32, batch 128 (4 workers/GPU)",50.58,24.72,2.05,102.3
+Equal total workers (4),50.58,28.76,1.76,87.9
+Batch 256,45.56,22.95,1.99,99.3
+AMP,31.0,16.94,1.83,91.5
+Raw files (5k),19.23,16.27,1.18,59.1
+"FP32 b128, vs 1 GPU 8 workers",48.54,24.72,1.96,98.2
